@@ -1,0 +1,26 @@
+import datetime
+
+def chatbot():
+    print("hello! i'm a simple rule-based chatbot")
+    while True:
+        user_input = input("you: ").lower()
+        if "bye" in user_input:
+            print("chatbot: Goodbye! Have a nice day 😊")
+            break
+        if "hello" in user_input or "hi" in user_input:
+            print("chatbot: hello!")
+        elif "how are you" in user_input:
+            print("chatbot: yes! i'm good")
+        elif "help" in user_input:
+            print("chatbot: yes. how can i help you")
+            print("chatbot: what about you")
+        elif "fine" in user_input or "good" in user_input:
+            print("chatbot: great!, how can i help you??")
+        elif "today's date" in user_input:
+            today = datetime.datetime.now().strftime("%d-%m-%Y")
+            print(f"chatbot: {today} — do you need any help?")
+        else:
+            print("chatbot: try any other things")
+
+chatbot()
+
